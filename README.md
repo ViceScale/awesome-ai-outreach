@@ -250,6 +250,8 @@ The goal of this repository is to document the **Modern Growth Stack**, moving a
 
 ![web](image/alg_I.png) [Smartlead](https://smartlead.ai) - Cold email infrastructure focusing on deliverability and API automation.
 
+![web](image/alg_I.png) [Swift Outbox](https://swiftoutbox.com) - Cold email platform that reads each lead's website, writes a separate email for every lead, and sends it from the user's own mailboxes.
+
 ![web](image/alg_I.png) [Woodpecker](https://woodpecker.co) - Cold email automation with sender rotation and deliverability safeguards.
 
 ## Email Deliverability & Verification
